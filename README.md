@@ -37,7 +37,6 @@ Google Maps para esa compilación.
 - `utils/busqueda.ts`: validación de coordenadas y consulta de direcciones.
 - `tests/busqueda.test.ts`: pruebas de validación y datos del JSON.
 - `PRUEBAS.md`: comprobaciones realizadas y pruebas en teléfono pendientes.
-- `evidencias/emulador/`: capturas de las pruebas con ubicación simulada.
 - `evidencias/telefono/`: capturas de permiso, copia, búsqueda y seguimiento en teléfono.
 
 ## Pruebas de uso
