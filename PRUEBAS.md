@@ -27,7 +27,7 @@ La posición del emulador es simulada.
 | Prueba | Resultado visible | Evidencia |
 | --- | --- | --- |
 | Solicitud de permiso | Android ofrece ubicación precisa o aproximada y las opciones de autorización. La captura muestra la solicitud, no la decisión final. | [Permiso](evidencias/telefono/01_permiso_ubicacion.png) |
-| Copiar coordenadas | Aparece el aviso **Copiado** con las coordenadas. Falta la captura del texto pegado en otra aplicación. | [Copia](evidencias/telefono/02_copiar_coordenadas.png) |
+| Copiar coordenadas | Aparece el aviso **Copiado** en la app y el texto de las coordenadas se muestra en el chat personal de WhatsApp. | [Copia](evidencias/telefono/02_copiar_coordenadas.png), [texto en WhatsApp](evidencias/telefono/06_coordenadas_pegadas.png) |
 | Coordenadas inválidas | La búsqueda `95, -78` se rechaza y muestra los rangos permitidos. | [Búsqueda inválida](evidencias/telefono/03_busqueda_invalida.png) |
 | Mapa y ficha | Se ven los tres pines naranjas, el marcador azul y la ficha Norte abierta. Parte de la ficha queda fuera del borde izquierdo. | [Mapa y ficha](evidencias/telefono/04_seguimiento_lectura_1.png) |
 | Seguimiento | Dos capturas muestran **Seguimiento activo en primer plano**, lecturas distintas y un cambio de posición del marcador azul respecto de los hospedajes. | [Lectura 1](evidencias/telefono/04_seguimiento_lectura_1.png), [lectura 2](evidencias/telefono/05_seguimiento_lectura_2.png) |
@@ -49,9 +49,13 @@ La versión de estas capturas no se ha asociado a un commit concreto.
 Al introducir `95, -78`, la latitud supera el máximo de 90. La aplicación muestra
 el aviso de coordenadas fuera de rango en lugar de mover el mapa a ese valor.
 
+### Copia de coordenadas
+
+Copié las coordenadas de la app y las pegué en mi chat de WhatsApp para comprobar
+que se podían usar en otra aplicación. La captura muestra el texto en el celular.
+
 ## Evidencias por completar
 
-- Pegar las coordenadas en Notas u otra aplicación y guardar la captura.
 - Guardar una captura donde se lea completa la ficha del hospedaje.
 - Buscar una dirección completa de Bagua y registrar el resultado.
 - Comprobar las tres fichas y el retorno con **Seguir mi ubicación**.
