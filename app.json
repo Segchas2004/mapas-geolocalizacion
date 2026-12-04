@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Explorar Bagua",
+    "slug": "bagua-mapa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.segchas2004.baguamapa",
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "ios": {
+      "bundleIdentifier": "com.segchas2004.baguamapa"
+    },
+    "plugins": [
+      ["expo-location", {
+        "locationWhenInUsePermission": "Permitir ubicación para mostrar tu posición en el mapa",
+        "isAndroidBackgroundLocationEnabled": false,
+        "isAndroidForegroundServiceEnabled": false,
+        "isIosBackgroundLocationEnabled": false
+      }]
+    ]
+  }
+}
