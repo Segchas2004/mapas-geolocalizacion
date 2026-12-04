@@ -22,13 +22,38 @@ Capturas: [ficha del hospedaje](evidencias/emulador/02_ficha_hospedaje.png)
 y [coordenadas inválidas](evidencias/emulador/03_coordenadas_invalidas.png).
 La posición del emulador es simulada.
 
-## Pendientes en el teléfono
+## Evidencias de teléfono — 4 de diciembre de 2026
 
-- Caminar y observar cómo cambian las coordenadas y el marcador.
-- Copiar las coordenadas y pegarlas en una nota.
-- Buscar una dirección completa de Bagua.
-- Revisar las tres fichas y volver con **Seguir mi ubicación**.
+| Prueba | Resultado visible | Evidencia |
+| --- | --- | --- |
+| Solicitud de permiso | Android ofrece ubicación precisa o aproximada y las opciones de autorización. La captura muestra la solicitud, no la decisión final. | [Permiso](evidencias/telefono/01_permiso_ubicacion.png) |
+| Copiar coordenadas | Aparece el aviso **Copiado** con las coordenadas. Falta la captura del texto pegado en otra aplicación. | [Copia](evidencias/telefono/02_copiar_coordenadas.png) |
+| Coordenadas inválidas | La búsqueda `95, -78` se rechaza y muestra los rangos permitidos. | [Búsqueda inválida](evidencias/telefono/03_busqueda_invalida.png) |
+| Mapa y ficha | Se ven los tres pines naranjas, el marcador azul y la ficha Norte abierta. Parte de la ficha queda fuera del borde izquierdo. | [Mapa y ficha](evidencias/telefono/04_seguimiento_lectura_1.png) |
+| Seguimiento | Dos capturas muestran **Seguimiento activo en primer plano**, lecturas distintas y un cambio de posición del marcador azul respecto de los hospedajes. | [Lectura 1](evidencias/telefono/04_seguimiento_lectura_1.png), [lectura 2](evidencias/telefono/05_seguimiento_lectura_2.png) |
+
+### Observación del seguimiento
+
+En ambas capturas el seguimiento aparece activo. Las coordenadas cambian y el
+marcador azul ocupa una posición diferente respecto de los pines naranjas.
+Los hospedajes permanecen en sus ubicaciones del JSON. El valor escrito en el
+buscador sigue siendo el mismo, mientras que la lectura del dispositivo cambia.
+Esto permite distinguir la consulta del mapa de la ubicación que recibe la app.
+
+Las capturas documentan dos lecturas de ubicación. No registran el tiempo ni la
+distancia del recorrido, por lo que no se calcula una distancia caminada.
+La versión de estas capturas no se ha asociado a un commit concreto.
+
+### Error controlado
+
+Al introducir `95, -78`, la latitud supera el máximo de 90. La aplicación muestra
+el aviso de coordenadas fuera de rango en lugar de mover el mapa a ese valor.
+
+## Evidencias por completar
+
+- Pegar las coordenadas en Notas u otra aplicación y guardar la captura.
+- Guardar una captura donde se lea completa la ficha del hospedaje.
+- Buscar una dirección completa de Bagua y registrar el resultado.
+- Comprobar las tres fichas y el retorno con **Seguir mi ubicación**.
 - Añadir el cuarto hospedaje al JSON y comprobar su pin.
-- Registrar la observación del desplazamiento y un error encontrado con su solución.
-
-Estas pruebas en teléfono todavía no tienen evidencias registradas.
+- Añadir la descripción de la persona que hizo el recorrido y del error más difícil de resolver.
